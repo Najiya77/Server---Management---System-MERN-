@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verify OTP</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="container form-container">
+    <h2>Enter OTP</h2>
+    <p style="text-align: center; color: #64748b; margin-bottom: 25px; font-size: 14px;">
+        We've sent a code to your email. Enter the 6-digit code below to finish verification.
+    </p>
+
+    <form action="/verifyOTP" method="POST">
+        
+        <% if (locals.email) { %>
+            <input type="hidden" name="email" value="<%= email %>">
+        <% } %>
+
+        <div class="form-group">
+            <label for="otp">Verification Code</label>
+            <input 
+                type="text" 
+                id="otp" 
+                name="otp" 
+                placeholder="000000" 
+                pattern="\d{6}" 
+                maxlength="6" 
+                inputmode="numeric"
+                style="text-align: center; font-size: 20px; letter-spacing: 6px; font-weight: bold;"
+                required
+            >
+        </div>
+
+        <button type="submit" class="btn btn-add btn-block">
+            Verify OTP
+        </button>
+    </form>
+
+    <!-- <div class="form-footer">
+        Didn't receive the code? 
+        <a href="/sendOTP">Resend OTP</a>
+    </div> -->
+</div>
+
+</body>
+</html>

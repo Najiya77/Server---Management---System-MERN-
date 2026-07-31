@@ -1,0 +1,134 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #74ebd5, #9face6);
+    padding: 20px;
+}
+
+/* Form Container */
+.form-container {
+    width: 100%;
+    max-width: 450px;
+    background: #fff;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+    font-size: 28px;
+}
+
+/* Form Groups */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #444;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.form-group input:focus {
+    border-color: #4a69bd;
+    box-shadow: 0 0 8px rgba(74, 105, 189, 0.3);
+}
+
+/* Submit Button */
+.form-actions {
+    margin-top: 25px;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn-add-submit {
+    background: #27ae60;
+}
+
+.btn-add-submit:hover {
+    background: #1e8449;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(39, 174, 96, 0.3);
+}
+
+.btn-add-submit:active {
+    transform: scale(0.98);
+}
+
+/* Placeholder */
+input::placeholder {
+    color: #999;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+    .form-container {
+        padding: 25px;
+    }
+
+    .form-container h2 {
+        font-size: 24px;
+    }
+
+    .btn {
+        font-size: 15px;
+    }
+}
+/* File Input Specific Styles */
+.form-group input[type="file"] {
+    padding: 8px; /* Slightly less padding to account for the browser button styling */
+    cursor: pointer;
+    background: #fdfdfd;
+}
+
+/* Style the native browser "Choose File" button */
+.form-group input[type="file"]::file-selector-button {
+    background: #4a69bd;
+    border: none;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-right: 10px;
+    transition: 0.2s ease;
+}
+
+.form-group input[type="file"]::file-selector-button:hover {
+    background: #3c5496;
+}

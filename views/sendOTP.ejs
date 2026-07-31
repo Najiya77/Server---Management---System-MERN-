@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Send OTP</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="container form-container">
+    <h2>Verify Email</h2>
+    <p style="text-align: center; color: #64748b; margin-bottom: 25px; font-size: 14px;">
+        Enter your registered email address to receive a 6-digit verification code.
+    </p>
+
+    <form action="/sendOTP" method="POST">
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input 
+                type="email" 
+                id="email" 
+                name="email" 
+                placeholder="example@domain.com" 
+                required
+            >
+        </div>
+
+        <button type="submit" class="btn btn-update btn-block">
+            Send OTP
+        </button>
+    </form>
+
+    <div class="form-footer">
+        <a href="/login">← Back to Login</a>
+    </div>
+</div>
+
+</body>
+</html>
